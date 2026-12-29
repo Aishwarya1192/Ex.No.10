@@ -1,66 +1,221 @@
 # Ex.No.10
 Content Creation (Reports, Articles, Case Studies, etc.) Using Prompt Patterns
 
-## Date:
-## Reg. No.
 
-## Aim:
-To demonstrate how various prompting techniques (query decomposition, decision-making, semantic filtering, etc.) can be employed to create content such as reports, articles, case studies, or creative works like comic books, using ChatGPT or similar models. The objective is to highlight how different prompt structures affect the content's quality, coherence, and structure.
+## Reg. No.212225060005
 
-## Procedure:
-1.	Introduction to Prompt Patterns: Begin by understanding the following prompt patterns:
-○	Query Decomposition: Breaking down complex queries into smaller, actionable parts.
-○	Decision Making: Asking the model to choose between options or directions.
-○	Answer Engineering: Refining outputs by giving detailed instructions on how to structure or format the answer.
-○	Fact Check List: Ensuring the content is factually accurate, especially for reports or case studies.
-○	Tail Generation: Extending the content logically to create depth in storytelling or analysis.
-○	Menu Actions: Presenting multiple action choices and guiding the AI to select one.
-○	Semantic Filter: Applying filters to control the tone, style, and accuracy of the content.
-2.	Choosing the Content Type: Decide on the type of content you want to create. This could be:
-○	Reports (e.g., industry analysis, sustainability reports, etc.)
-○	Case Studies (e.g., business solutions, technological innovations)
-○	Articles (e.g., opinion pieces, educational articles)
-○	Creative Content (e.g., comic book story, short stories, video scripts)
-3.	For example, you could choose a business report on market trends, a case study on a successful startup, or even a story-based prompt like creating a fictional world for a comic.
-4.	Creating the Prompts:
-○	Start with simple prompts to generate initial content.
-○	Gradually refine the prompts, moving toward more complex techniques like decision-making (asking the model to pick one of several options), tail generation (extending the narrative), and semantic filtering (adjusting style or tone).
-5.	Generating and Refining Outputs: Use the model to generate initial drafts, and then refine the outputs using iterative adjustments:
-○	For a report, prompt the model with basic data, then ask for a deeper analysis and insights.
-○	For creative content, refine the initial story idea with specific details on characters, settings, or actions.
-6.	Review and Evaluation: After generating content, evaluate the outputs for:
-○	Coherence: Is the generated content logical and structured?
-○	Creativity/Originality: Is the content engaging and fresh?
-○	Accuracy: Is the content factually accurate (for reports and case studies)?
-○	Tone and Style: Does the content match the intended tone (formal, creative, educational)?
-________________________________________
-Test Case Scenarios for Content Generation: (USE ANY 2)
-content generation scenarios:
-1.	Business Report on Market Trends
-2.	Case Study on Business Success
-3.	Article on Climate Change
-4.	Creative Writing - Sci-Fi Short Story
-5.	Educational Report on Renewable Energy
-6.	Product Launch Announcement
-7.	Travel Blog Post
-8.	Research Paper on Artificial Intelligence
-9.	Interview Transcript for Documentary
-10.	Sustainability Practices in Fashion
-11.	How to Build an E-commerce Website
-12.	Social Issue Awareness Campaign
-13.	Artificial Intelligence Impact on Healthcare
-## Instructions:
-1.	Select a Topic: Choose a topic (e.g., market trends, climate change, sci-fi story) that interests you.
-2.	Use Basic Prompts: Start by crafting simple, general prompts to generate initial content.
-3.	Refine Your Prompts: Gradually introduce more complexity by adding details, refining the structure, and using different prompt techniques like decision making or semantic filtering.
-4.	Evaluate the Output: Review the generated content for clarity, creativity, and accuracy.
-5.	Iterate for Improvement: Based on the feedback, refine the prompts and regenerate the content as needed.
+## **Title: Engineering Domain – AI-Based Automatic Street Light Circuit Design Assistant Using Prompt Engineering**
 
-## Deliverables:
-1.	First Draft: A basic draft of the report, case study, article, or story generated using simple prompts.
-2.	Refined Content: A more detailed and structured output, achieved by applying more advanced prompt techniques.
-3.	Multiple Versions: Different versions of the content, showing the effect of prompt changes on the output.
-4.	Final Version: The polished version of the content after incorporating feedback and refining the prompts.
+### **Aim:**
 
-## Conclusion:
-By applying various prompting techniques, you can generate high-quality content for a wide range of use cases, from business reports and case studies to creative works like short stories and articles. This experiment demonstrates how structured prompting can guide AI models like ChatGPT to create coherent, accurate, and engaging outputs tailored to specific needs.
+To develop an AI-based Automatic Street Light Circuit Design Assistant using Prompt Engineering techniques in the Electronics and Communication Engineering (ECE) domain. The experiment demonstrates how AI can be used to explain circuit operation, select suitable electronic components, perform basic electrical calculations and troubleshoot circuit problems using effective prompts.
+
+### **Procedure:**
+
+**1. Selection of Engineering Domain:**
+
+The selected engineering domain is Electronics and Communication Engineering (ECE).
+
+**2. Problem Identification:**
+
+In traditional street light systems, lights are manually switched ON and OFF. This may result in unnecessary power consumption during daytime. An automatic street light system using an LDR sensor can solve this problem by detecting the surrounding light intensity and controlling the LED automatically.
+
+**3. Introduction to Prompt Engineering:**
+
+The following prompting techniques are used:
+
+- **Query Decomposition:** Breaking the circuit design problem into smaller steps.
+- **Decision Making:** Selecting suitable electronic components.
+- **Answer Engineering:** Asking AI to provide circuit explanations and calculations in a structured format.
+- **Fact Check List:** Verifying component values and calculations.
+- **Tail Generation:** Generating additional applications and advantages.
+- **Menu Actions:** Providing options for circuit design, component selection and troubleshooting.
+- **Semantic Filter:** Generating explanations in simple language suitable for ECE students.
+
+**4. Designing the AI Solution:**
+
+Develop an AI-based Automatic Street Light Design Assistant using ChatGPT.
+
+The system generates:
+
+- Circuit explanations.
+- LDR sensor working principles.
+- Component recommendations.
+- Basic electrical calculations.
+- Automatic light control suggestions.
+- Troubleshooting guidance.
+
+**5. Creating the Prompts:**
+
+Different prompts are created to obtain circuit-related information.
+
+**Prompt 1 – Basic Prompt**
+
+Input Prompt:
+
+"Explain how an automatic street light circuit works using an LDR sensor."
+
+AI Output:
+
+An automatic street light circuit uses an LDR sensor to detect the surrounding light intensity. During daytime, the light remains OFF. During nighttime, the LDR detects darkness and the circuit switches the LED ON automatically.
+
+**Prompt 2 – Detailed Prompt**
+
+Input Prompt:
+
+"Act as an electronics tutor. Explain how to design an automatic street light circuit using an LDR sensor, a 9V battery, a transistor and an LED. Explain the function of each component and the working principle step by step."
+
+AI Output:
+
+The main components are:
+
+- LDR – Detects surrounding light intensity.
+- Transistor – Acts as an electronic switch.
+- LED – Produces light.
+- Resistor – Limits current.
+- Battery – Provides DC supply.
+- Connecting wires – Complete the circuit.
+
+Working:
+
+1. During daytime, the LDR receives sufficient light.
+2. Its resistance decreases.
+3. The transistor remains in the OFF state in the appropriate circuit configuration.
+4. The LED remains OFF.
+5. During nighttime, LDR resistance increases.
+6. The transistor switches ON.
+7. The LED glows automatically.
+
+**Prompt 3 – Component Selection Prompt**
+
+Input Prompt:
+
+"Suggest suitable electronic components for an automatic street light circuit using an LDR sensor. Explain the function of each component in a table."
+
+AI Output:
+
+| Component        | Function                |
+| ---------------- | ----------------------- |
+| LDR sensor       | Detects light intensity |
+| BC547 transistor | Acts as a switch        |
+| LED              | Produces light          |
+| Resistor         | Controls current        |
+| 9V battery       | Provides power          |
+| Connecting wires | Connect components      |
+
+**Prompt 4 – Troubleshooting Prompt**
+
+Input Prompt:
+
+"Act as an electronics troubleshooting assistant. Explain the possible reasons why an automatic street light circuit is not working. Present the problems and solutions in a table."
+
+AI Output:
+
+| Problem                  | Possible Solution          |
+| ------------------------ | -------------------------- |
+| LED not glowing          | Check LED polarity         |
+| LDR not responding       | Check LDR connections      |
+| Transistor not switching | Check transistor terminals |
+| Loose connections        | Check connecting wires     |
+| No power supply          | Check battery voltage      |
+
+**6. Prompt Iteration:**
+
+The initial prompt is gradually improved by adding specific instructions.
+
+- **Iteration 1 – General Instruction:** Explain an automatic street light circuit.
+- **Iteration 2 – Adding Specific Requirements:** Include an LDR sensor, transistor, LED and 9V battery.
+- **Iteration 3 – Adding Output Structure:** Explain the aim, components, working principle, applications and advantages.
+- **Iteration 4 – Accuracy Verification:** Verify component specifications, circuit connections and technical information.
+
+**7. Test Case Scenarios:**
+
+**Test Case 1 – Automatic Street Light Operation**
+
+User Input:
+
+"Explain how an automatic street light works using an LDR sensor during daytime and nighttime."
+
+AI Output:
+
+- During daytime, the LDR receives more light and its resistance decreases.
+- The transistor remains OFF in the selected circuit configuration.
+- The LED remains OFF.
+- During nighttime, LDR resistance increases.
+- The transistor switches ON and the LED starts glowing.
+
+Result:
+
+The AI successfully explains the automatic switching operation of the street light system.
+
+**Test Case 2 – Voltage Divider Circuit**
+
+User Input:
+
+"Calculate the output voltage of a voltage divider circuit using two 10kΩ resistors connected to a 9V DC supply."
+
+AI Output:
+
+Given:
+
+- Input Voltage = 9V
+- R1 = 10kΩ
+- R2 = 10kΩ
+
+Voltage divider formula:
+
+\\[ V\_{out}=V\_{in}\times\frac{R_2}{R_1+R_2} \\]
+
+Substituting the values:
+
+\\[ V\_{out}=9\times\frac{10}{10+10} \\]
+
+\\[ V\_{out}=4.5V \\]
+
+Result:
+
+The AI correctly calculates the output voltage as 4.5V and explains the voltage divider principle.
+
+**8. AI Output Evaluation:**
+
+AI-generated responses are evaluated using the following parameters:
+
+1. **Accuracy:** Check whether the technical information is correct.
+2. **Relevance:** Verify whether the response addresses the circuit design problem.
+3. **Clarity:** Ensure that the explanation is easy to understand.
+4. **Completeness:** Check whether all required information is provided.
+5. **Consistency:** Verify that component values and explanations remain consistent.
+
+**9. Ethical Considerations:**
+
+1. Verify AI-generated circuit information before implementation.
+2. Ensure proper voltage and current ratings.
+3. Avoid incorrect component recommendations.
+4. Protect personal and confidential information.
+5. Perform human verification before practical circuit testing.
+
+### **Applications:**
+
+1. Automatic street lighting systems.
+2. Smart home lighting systems.
+3. Energy-saving lighting applications.
+4. Garden and outdoor lighting.
+5. Automatic corridor lighting.
+
+### **Advantages:**
+
+1. Reduces manual operation.
+2. Saves electrical energy.
+3. Provides automatic light control.
+4. Helps students understand sensor-based circuits.
+5. Provides quick circuit explanations and troubleshooting solutions.
+
+### **Result:**
+
+An AI-based Automatic Street Light Circuit Design Assistant was successfully developed using Prompt Engineering techniques. The AI generated circuit explanations, suggested suitable components, explained LDR operation, performed basic electrical calculations and provided troubleshooting solutions.
+
+### **Conclusion:**
+
+This experiment demonstrates how Prompt Engineering techniques can be applied in Electronics and Communication Engineering to develop an AI-based circuit design assistant. It helps students understand sensor-based circuits, select suitable components and solve basic engineering problems.
+
+The experiment also demonstrates how prompt refinement and AI output evaluation improve the accuracy, clarity and usefulness of AI-generated engineering solutions.
